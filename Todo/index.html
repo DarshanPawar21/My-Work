@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo's</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container ">
+        <div class="con_1 rounded mt-4">
+            <h2 class="text-light d-flex justify-content-center">Daily Todo</h2>
+            <div class="d-flex justify-content-center gap-4">
+                <div class="mb-2">
+                    <input type="text" class="form-control w-auto" id="input"
+                        placeholder="ex - Workout ,reading ets.....">
+                    <div class="form-field">
+                        <label for="exampleFormControlTextarea1" class="form-label w-100">Enter your Description</label>
+                        <textarea class="form-control" id="input_area"></textarea>
+                    </div>
+                </div>
+                <div>
+                    <select id="input-priority" class="form-select  mb-3" aria-label="Large select example">
+                        <option selected value="Defult">Select Priority</option>
+                        <option value="High">High</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+                </div>
+                <div>
+                    <button id="update-btn" class="btn btn-primary"> Update Todo</button>
+                    <button id="add-btn" class="btn btn-primary"> Add Todo</button>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex w-100">
+            <div class="w-100 rounded mt-4">
+                <h2 class="pt-2 mb-3">Your Daily Todo :</h2>
+                <div id="todo_collection" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3"></div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+<script src="./script.js"></script>
+
+</html>
