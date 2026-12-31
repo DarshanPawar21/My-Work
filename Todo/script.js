@@ -26,7 +26,7 @@ const Handle_input = () => {
 const displaytodo = () => {   // Display todo
     todoCollection.innerHTML = "";
     const values = JSON.stringify(localStorage.getItem("todes")); // local storage thi data aave 6e;
-    values ||value_list.map((todo, i) => {    // vlue.list ke aadar ((todo)=)
+     value_list.map((todo, i) => {    // vlue.list ke aadar ((todo)=)
         const div = document.createElement("div");
         div.className = "col";
         div.innerHTML = `<div class="card h-100">
