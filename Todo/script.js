@@ -6,7 +6,7 @@ const todoCollection = document.getElementById("todo_collection");
 const Update_TodoButton = document.getElementById("update-btn");
 
 let isUpdate = false;
-let value_list = JSON.parse(localStorage.getItem("todos"));
+let value_list = JSON.parse(localStorage.getItem("todos")) || [};
 let index = 0;
 // todo ni aadar aavata valure ne handel kravau kary kare 6e
 
@@ -25,8 +25,8 @@ const Handle_input = () => {
 
 const displaytodo = () => {   // Display todo
     todoCollection.innerHTML = "";
-    // local storage thi data aave 6e;
-    value_list.map((todo, i) => {    // vlue.list ke aadar ((todo)=)
+    const values = JSON.stringify(localStorage.getItem("todes")); // local storage thi data aave 6e;
+    values ||value_list.map((todo, i) => {    // vlue.list ke aadar ((todo)=)
         const div = document.createElement("div");
         div.className = "col";
         div.innerHTML = `<div class="card h-100">
